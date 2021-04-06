@@ -1,0 +1,6 @@
+Encender:  Prenden leds en orden --> R,B,G
+Led rojo parpadea cada segundo
+Rst: B,R,B,G
+Chrg: Led naranja 
+Acercamiento HNFC al lector NFC: Leds azul/verde
+Batería baja: Led rosa
