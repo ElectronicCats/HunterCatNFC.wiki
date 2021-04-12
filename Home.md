@@ -3,4 +3,4 @@
 [[/assets/Hunter_Cat_NFC.jpg]]
 
 
-Black and White versions. Find your favorite version in our store.
+               **Black** and White versions. Find your favorite version in our store.
