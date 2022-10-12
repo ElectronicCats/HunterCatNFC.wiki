@@ -1,4 +1,4 @@
-# Welcome to the HunterCatNFC wiki!
+# Welcome to the Hunter Cat NFC wiki!
 
 [[/assets/Hunter_Cat_NFC.jpg]]
 
