@@ -9,6 +9,8 @@
 
                         Black and White versions are available. Find your favorite version in our store.
 
-<a href="https://electroniccats.com/store/hunter-cat-nfc//">
+<a href="https://electroniccats.com/store/hunter-cat-nfc/">
+ <p align="center">
   <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+ </p>
 </a>
