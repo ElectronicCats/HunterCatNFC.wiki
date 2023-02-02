@@ -1,8 +1,11 @@
 # Welcome to the Hunter Cat NFC wiki!
 
 
-![Hunter_Cat_NFC](https://user-images.githubusercontent.com/107638696/216455658-128e4589-53a3-4a92-9ddd-d264ae84368a.jpg)
-
+<a href="https://github.com/ElectronicCats/HunterCatNFC/wiki">
+ <p align="center">
+  <img src="https://user-images.githubusercontent.com/107638696/216455658-128e4589-53a3-4a92-9ddd-d264ae84368a.jpg" height="600" />
+ </p>
+</a>
 
                                 Black and White versions are available. Find your favorite version in our store.
 
