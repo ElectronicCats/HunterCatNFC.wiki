@@ -16,6 +16,8 @@
   * [Hunter Cat NFC's buttons, switches, and LEDs](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#hunter-cat-nfcs-buttons-switches-and-leds)
     * [Turning ON Hunter Cat NFC](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#turning-on-hunter-cat-nfc)
     * [Enter Bootloader mode](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#enter-bootloader-mode)
+      * [Hunter Cat NFC v1.4 or below](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#hunter-cat-nfc-v14-or-below)
+      * [Hunter Cat NFC v2.0 or above](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#hunter-cat-nfc-v20-or-above)
     * [Charging Hunter Cat NFC's battery](https://github.com/ElectronicCats/HunterCatNFC/wiki/3.--Understanding-Hunter-Cat-NFC#charging-hunter-cat-nfcs-battery)
 
 * [**First steps with Hunter Cat NFC 1.4 or below**](https://github.com/ElectronicCats/HunterCatNFC/wiki/4.--First-steps-with-Hunter-Cat-NFC-1.4-or-below)
