@@ -3,14 +3,18 @@
 
 <a href="https://github.com/ElectronicCats/HunterCatNFC/wiki">
  <p align="center">
-  <img src="https://user-images.githubusercontent.com/107638696/216455658-128e4589-53a3-4a92-9ddd-d264ae84368a.jpg" height="600" />
+  <img src="https://github.com/ElectronicCats/HunterCatNFC/assets/107638696/94d9b61d-ca3e-4c86-ab1b-43bc9a33061b" width=40% />
  </p>
 </a>
 
-                        Black and White versions are available. Find your favorite version in our store.
+***
+
+<p align=center>
+HuntercCat NFC has a reversible faceplate.
+</p>
 
 <a href="https://electroniccats.com/store/hunter-cat-nfc/">
  <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width=20% />
  </p>
 </a>
