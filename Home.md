@@ -15,6 +15,6 @@ Hunterc Cat NFC has a reversible faceplate.
 
 <a href="https://electroniccats.com/store/hunter-cat-nfc/">
  <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width=20% />
+  <img src="https://github.com/ElectronicCats/HunterCatNFC/assets/107638696/d49f263c-4b70-4df3-b06b-820b82af41b5" width=20% />
  </p>
 </a>
